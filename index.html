@@ -856,7 +856,7 @@ body{background:var(--bg);color:var(--text-primary);font-family:'Pretendard Vari
       <div class="col-inner" id="contractFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
     <div class="dual-col">
-      <div class="col-hdr"><div class="col-dot" style="background:var(--cyan)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">💰</span> 입금 완료 라이브</div><div class="col-cnt" id="pmTotal">4</div><div class="col-u">건</div></div><div class="col-monthly" data-card="payment"><span class="col-monthly-data">1월 370건 · 2월 377건 · 3월 459건 · 4월 559건 · 5월 423건 · 6월 447건 · 7월 438건 · 8월 424건 · 9월 420건 · 10월 422건 · 11월 366건 · 12월 4건</span><span class="col-monthly-tail">2026년</span></div>
+      <div class="col-hdr"><div class="col-dot" style="background:var(--cyan)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">💰</span> 입금 완료 라이브</div><div class="col-cnt" id="pmTotal">55</div><div class="col-u">건</div></div><div class="col-monthly" data-card="payment"><span class="col-monthly-data">1월 370건 · 2월 377건 · 3월 459건 · 4월 559건 · 5월 423건 · 6월 447건 · 7월 438건 · 8월 424건 · 9월 420건 · 10월 422건 · 11월 366건 · 12월 55건</span><span class="col-monthly-tail">2026년</span></div>
       <div class="col-inner" id="paymentFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
   </div>
@@ -1073,10 +1073,11 @@ function cItem(d,i,isNew){const e=document.createElement('div');e.className='fi'
 cHist.forEach((d,i)=>$('contractFeed').appendChild(cItem(d,i)));
 
 const pHist = [
-  {co:'주식회사 와*가*플*',amt:132000,time:'12/2'},
-  {co:'(주)미*광',amt:275000,time:'12/2'},
-  {co:'(주)새*비*에* 농*회*법*',amt:4400000,time:'12/1'},
-  {co:'더*은*양*원',amt:6071500,time:'12/1'}
+  {co:'잇*택* 분*',amt:1100000,time:'12/3'},
+  {co:'가*시*템*조',amt:440000,time:'12/2'},
+  {co:'현*엘*베*터*식*사',amt:5566000,time:'12/2'},
+  {co:'튼*병*',amt:310000,time:'12/2'},
+  {co:'미*미*원',amt:3200900,time:'12/2'}
 ];
 function pItem(d,i,isNew){const e=document.createElement('div');e.className='fi';
   e.innerHTML=`<div class="fi-status" style="background:var(--cyan)"></div><div class="fi-info"><div class="fi-team">${d.co}</div><div class="fi-meta">입금 완료 · ${d.time||'방금'}</div></div>${isNew?'<span class="fi-new">NEW</span>':''}<div class="fi-amt">${fmt(d.amt)}</div>`;
@@ -1113,6 +1114,7 @@ let AI_MVP_DATA = {
       {name:'허혜진',team:'노무관리팀',date:'12/3',title:'[사실] 쁨글로벌의원(명동) 11월 중도퇴사자(18명 중 재산정 4명) 급여대장 초안·수정본 작성과 중도퇴직…',body:'[사실] 확인된 산출물: 다수 사업장의 11월 급여대장(작성·검증·수정본), 중도퇴사자 재산정, 퇴직연금(DC) 납입액, 세금계산서 발행 안내 메일을 당일 작성·발송함. [추측] 급여대장 작성·검증, 4대보험·중도퇴사 정산, 세후 역산 등 반복 수치 작업 과정에서 AI 보조를 활용했을 가능성이 높음(평소 처리 패턴 기준).',tool:'Claude',score:8},
       {name:'함지우',team:'기업지원팀',date:'12/3',title:'대리인 갱신 팩스를 처리하다가 선임신고서의 「피보험자격 신고」 체크를 발견하고, 팀이 하지 않는 업무이므로…',body:'봇 대화 31건(직접 요청 28건 + 예약 3건, 일지 작성 제외). 예약 점검 3건 실행. 메일에서 가족관계증명서를 찾아 내용을 확인했다. 업무일지에 캘린더 회의를 함께 적는지 확인했다. 오전·오후에 어드민 적용제외·노션 4대보험 환급 검토 화면 관련 요청을 첨부와 함께 맡겼다. 16:32부터 대리인 갱신 안내 메일 초안을 요청하고, \'서류 신규 작성이 아니라 기존 서류로 갱신한다\'는 취지로 문구를 고쳤으며 담당자 휴대전화 안내 문구를 넣었다. 16:52부터 고용24 대리인 갱신 팩스를 사업장별·일괄로 요청했다. 보은새마을금고는…',tool:'Claude',score:7.5},
       {name:'박희랑',team:'노무관리팀',date:'12/3',title:'[사실] 17:00~17:05 한얼종합건설 건: 박희랑이 일용직 손경출 기간(11/2~11/30 21일, 세…',body:'[추측·흔적 기반] 박희랑 본인의 메모 페이지(A, "박희랑 AI 활용 메모")에는 이번 집계 기간 해당 기록이 없어, 아래는 전부 Slack 채널 #박희랑-급여AI(C, 봇 페르소나 \'권설옥 부장\', claude-opus-5-5, 메시지 말미 "다음을 사용하여 보냄 Claude" 표기 확인)에서 확인된 흔적을 근거로 재구성함. [집계 기간: 2026-12-02(수) 17:00 ~ 2026-12-03(목) 17:10 KST] ①[추측] (주)한얼종합건설 — 11월 귀속 급여대장 3차 정정요청 처리 - [사실] 10:09 체크인:…',tool:'Claude',score:7},
+      {name:'정보람',team:'기업지원팀',date:'12/3',title:'[추측] (업무일지 기반, AI 수행 여부 미확인) 인천골드VIP요양원 사업장 검토 → 전…',body:'[사실] 소스 B(보람 업무일지 12-03): 업무 약 16건 — 지원금 신청 3건(양산·안양새마을금고 출산육아기 간접/대체), 자료 회신·검토(급여명세서·재직증명서·가족관계증명서·이체확인증), 사업장 소통 4건, 서울관악고용센터 응대(서울VIP요양병원 대체인력), 인천골드VIP요양원 검토·보고서 발송, 재스크래핑 11곳, 지급확인 5곳, 대리인 갱신 18곳.…',tool:'Claude',score:7},
       {name:'박혜빈',team:'노무관리팀',date:'12/3',title:'[의견] 산재 무급처리 질문에서 출발해 4대보험 휴직신고 → 사업장 의무 → 임금대장 기재 → 가산수당까지…',body:'[사실] Claude 세션 1건(「산재 신청 시 무급처리 규정」, 15:38~15:57)에서 연속 질문 5개: ① 산재 신청 시 못 나온 날 무급처리 가능 여부 ② 한 달 미만 휴업 시 휴직신고·납부유예 필요 여부 ③ 산재 요양 중 사업장 의무 ④ 휴업급여·요양급여의 임금대장 기재 여부 ⑤ 연장근로와 야간근로 가산 중복 여부. 답변은 법조문 근거(산재보험법 §52·§80, 근기법 §23②·§56·§60⑥·§79, 근기법 시행령 §2①·§27 등)와 4태그 형식으로 받음.',tool:'Claude',score:6},
       {name:'김우석',team:'기업지원팀',date:'12/3',title:'[사실] 송파드림재활병원 장애인고용부담금 건: 공단 재산정 통지서·처분사전통지서·산출총괄표 4종 수령 → 연…',body:'[사실] 클로드 코드: 오늘(KST) 세션 0개·질문 0건(claude-code 폴더 jsonl 전체 파싱, 오늘자 항목 없음). [사실] Cowork(산출물 흔적 기반): 김우석 서명/명의 보낸메일 7건(AI 활용 가능성 높음 1건), 임시보관함·메모리·Artifact·Docs 오늘 갱신 0건. [추측] 송파드림 재산정 결과 메일은 공단 통지서·산출총괄표 4종 PDF를 연도별 결과·사유·절차로 구조화한 형태여서 Cowork로 정리했을 가능성이 높다. [추측] 임금채권부담금 자료요청 5건은 동일 템플릿 메일로 AI 사용 여부 불확실…',tool:'Claude',score:4}
     ],
@@ -1120,11 +1122,11 @@ let AI_MVP_DATA = {
   /* [v8 인사팀] 팀별 활용 분포 — 이번 달 누적 일지 건수 (내림차순)
      주: 급여파트는 노무관리팀에 합산 (TEAM_ALIAS) */
   weeklyGrid: [
-    {team:'기업지원팀', total:11, avgRate:57, weekEntries:33, daily:[
+    {team:'기업지원팀', total:11, avgRate:60, weekEntries:34, daily:[
       {dateStr:'2026-11-30', used:7, entries:9, rate:64, isFuture:false},
       {dateStr:'2026-12-01', used:7, entries:9, rate:64, isFuture:false},
       {dateStr:'2026-12-02', used:6, entries:8, rate:55, isFuture:false},
-      {dateStr:'2026-12-03', used:5, entries:7, rate:45, isFuture:false},
+      {dateStr:'2026-12-03', used:6, entries:8, rate:55, isFuture:false},
       {dateStr:'2026-12-04', used:0, entries:0, rate:0, isFuture:true}
     ]},
     {team:'노무관리팀', total:10, avgRate:40, weekEntries:28, daily:[
@@ -3022,7 +3024,7 @@ const newC=[{team:'자문팀',cat:'노동사건'},{team:'건설팀',cat:'건설�
 const newP=[{co:'(주)강동엔지니어링',amt:3300000},{co:'에스원월드',amt:1100000},
   {co:'머니무브(주)',amt:2200000},{co:'정형외과의원',amt:220000},
   {co:'마틸다네일샵',amt:2200000},{co:'거산테크',amt:550000}];
-let ci=0,pi=0,ctT=8,pmT=4,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
+let ci=0,pi=0,ctT=8,pmT=55,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
 function now(){return new Date().toTimeString().slice(0,5);}
 
 function pushContract(){const d=newC[ci%newC.length];ci++;d.time=now();const prev=ctT;ctT++;
