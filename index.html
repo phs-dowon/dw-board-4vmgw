@@ -852,7 +852,7 @@ body{background:var(--bg);color:var(--text-primary);font-family:'Pretendard Vari
 <section class="card contract-card live-row" id="cardDual" aria-label="계약 체결 및 입금 완료 실시간 피드" style="grid-row:3;grid-column:1/3;">
   <div class="dual-feed">
     <div class="dual-col">
-      <div class="col-hdr"><div class="col-dot" style="background:var(--toss)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag today" style="margin-left:4px;font-size:10px;opacity:.85">전월</span><span class="col-ico" aria-hidden="true">✍️</span> 계약 체결 라이브</div><div class="col-cnt" id="ctTotal">8</div><div class="col-u">건</div></div><div class="col-monthly" data-card="contract"><span class="col-monthly-data">1월 3건 · 2월 13건 · 3월 3건 · 4월 11건 · 5월 4건 · 6월 12건 · 7월 6건 · 8월 11건 · 9월 8건 · 10월 4건 · 11월 8건</span><span class="col-monthly-tail">2026년</span></div><div class="col-hint" data-card="contract">이번 달(12월) 첫 계약 입력 대기 중 — 11월 마지막 5건 표시</div>
+      <div class="col-hdr"><div class="col-dot" style="background:var(--toss)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">✍️</span> 계약 체결 라이브</div><div class="col-cnt" id="ctTotal">2</div><div class="col-u">건</div></div><div class="col-monthly" data-card="contract"><span class="col-monthly-data">1월 3건 · 2월 13건 · 3월 3건 · 4월 11건 · 5월 4건 · 6월 12건 · 7월 6건 · 8월 11건 · 9월 8건 · 10월 4건 · 11월 8건 · 12월 2건</span><span class="col-monthly-tail">2026년</span></div>
       <div class="col-inner" id="contractFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
     <div class="dual-col">
@@ -1060,11 +1060,8 @@ setTimeout(() => { updateDonut(); }, 600);
 
 /* ── FEEDS ── */
 const cHist=[
-  {team:"HR",co:"(주)원*",cat:"신규",time:"11/27"},
-  {team:"HR",co:"주식회사 시*젠*루",cat:"신규",time:"11/25"},
-  {team:"미지정",co:"솥*집*동*",cat:"신규",time:"11/25"},
-  {team:"급여",co:"주식회사 봉*컴*니",cat:"신규",time:"11/17"},
-  {team:"기금",co:"에*앤*이* 주*회*",cat:"신규",time:"11/16"}
+  {team:"급여",co:"송*드*재*병*",cat:"신규",time:"12/15"},
+  {team:"HR",co:"에*앤*이* 주*회*",cat:"신규",time:"12/1"}
 ];
 const cMsgs=['고생하셨습니다!','축하합니다!','멋져요!','수고했어요!','잘했습니다!'];
 function cItem(d,i,isNew){const e=document.createElement('div');e.className='fi';
@@ -1073,11 +1070,11 @@ function cItem(d,i,isNew){const e=document.createElement('div');e.className='fi'
 cHist.forEach((d,i)=>$('contractFeed').appendChild(cItem(d,i)));
 
 const pHist = [
-  {co:'미*로*원',amt:2376000,time:'12/7'},
-  {co:'유*중*역*과*원',amt:881800,time:'12/7'},
-  {co:'김*강*과*원',amt:1278300,time:'12/7'},
-  {co:'아*디*인(주)',amt:300000,time:'12/7'},
-  {co:'송*웰*스*과*원',amt:330000,time:'12/7'}
+  {co:'신*농*협*조*',amt:3150400,time:'12/8'},
+  {co:'서*택*마*금*',amt:1290900,time:'12/8'},
+  {co:'(의)밝*마*의*재* 워*런*원',amt:1188000,time:'12/8'},
+  {co:'양*새*을*고',amt:957000,time:'12/8'},
+  {co:'(주)대*산*',amt:742500,time:'12/8'}
 ];
 function pItem(d,i,isNew){const e=document.createElement('div');e.className='fi';
   e.innerHTML=`<div class="fi-status" style="background:var(--cyan)"></div><div class="fi-info"><div class="fi-team">${d.co}</div><div class="fi-meta">입금 완료 · ${d.time||'방금'}</div></div>${isNew?'<span class="fi-new">NEW</span>':''}<div class="fi-amt">${fmt(d.amt)}</div>`;
@@ -3023,7 +3020,7 @@ const newC=[{team:'자문팀',cat:'노동사건'},{team:'건설팀',cat:'건설�
 const newP=[{co:'(주)강동엔지니어링',amt:3300000},{co:'에스원월드',amt:1100000},
   {co:'머니무브(주)',amt:2200000},{co:'정형외과의원',amt:220000},
   {co:'마틸다네일샵',amt:2200000},{co:'거산테크',amt:550000}];
-let ci=0,pi=0,ctT=8,pmT=64,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
+let ci=0,pi=0,ctT=2,pmT=64,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
 function now(){return new Date().toTimeString().slice(0,5);}
 
 function pushContract(){const d=newC[ci%newC.length];ci++;d.time=now();const prev=ctT;ctT++;
