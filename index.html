@@ -856,7 +856,7 @@ body{background:var(--bg);color:var(--text-primary);font-family:'Pretendard Vari
       <div class="col-inner" id="contractFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
     <div class="dual-col">
-      <div class="col-hdr"><div class="col-dot" style="background:var(--cyan)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">💰</span> 입금 완료 라이브</div><div class="col-cnt" id="pmTotal">69</div><div class="col-u">건</div></div><div class="col-monthly" data-card="payment"><span class="col-monthly-data">1월 370건 · 2월 377건 · 3월 459건 · 4월 559건 · 5월 423건 · 6월 447건 · 7월 438건 · 8월 424건 · 9월 420건 · 10월 422건 · 11월 366건 · 12월 69건</span><span class="col-monthly-tail">2026년</span></div>
+      <div class="col-hdr"><div class="col-dot" style="background:var(--cyan)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">💰</span> 입금 완료 라이브</div><div class="col-cnt" id="pmTotal">73</div><div class="col-u">건</div></div><div class="col-monthly" data-card="payment"><span class="col-monthly-data">1월 370건 · 2월 377건 · 3월 459건 · 4월 559건 · 5월 423건 · 6월 447건 · 7월 438건 · 8월 424건 · 9월 420건 · 10월 422건 · 11월 366건 · 12월 73건</span><span class="col-monthly-tail">2026년</span></div>
       <div class="col-inner" id="paymentFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
   </div>
@@ -1072,9 +1072,9 @@ cHist.forEach((d,i)=>$('contractFeed').appendChild(cItem(d,i)));
 const pHist = [
   {co:'이*원*김*민* 건*',amt:3300000,time:'12/9'},
   {co:'서*군*산*협*조*',amt:1255500,time:'12/9'},
-  {co:'대*개*택*새*을*고',amt:156900,time:'12/9'},
-  {co:'(주)핸*',amt:134900,time:'12/9'},
-  {co:'신*농*협*조*',amt:3150400,time:'12/8'}
+  {co:'로*배*설*',amt:275000,time:'12/9'},
+  {co:'하*테*',amt:220000,time:'12/9'},
+  {co:'(주)원*건*',amt:165000,time:'12/9'}
 ];
 function pItem(d,i,isNew){const e=document.createElement('div');e.className='fi';
   e.innerHTML=`<div class="fi-status" style="background:var(--cyan)"></div><div class="fi-info"><div class="fi-team">${d.co}</div><div class="fi-meta">입금 완료 · ${d.time||'방금'}</div></div>${isNew?'<span class="fi-new">NEW</span>':''}<div class="fi-amt">${fmt(d.amt)}</div>`;
@@ -1104,6 +1104,7 @@ let AI_MVP_DATA = {
   ],
   /* [v8 인사팀] 베스트 사례 — 전일 작성 일지 중 점수 높은 순으로 회전 */
   bestCases: [
+      {name:'길경찬',team:'기업지원팀',date:'12/9',title:'[사실] 강혜의료재단 고안직능 요율 환급에서 "다른 사업장들 부과요율과 …',body:'[사실] 강혜의료재단 고안직능 요율 환급에서 "다른 사업장들 부과요율과 근로자수 비교해서 재유예가 5년인지 교차검증해볼 수 있을까"로 AI의 해석을 데이터로 검증시킨 장면이 이날의 핵심이다. [사실] 앞 단계에서 이미 해석이 둘로 갈려 있었다 — A안(최초 초과 2018년 기준 5년 유예)이면 청구 가능액은 2023년분 약 2,480만원, B안(2021년 …',tool:'Claude',score:10},
       {name:'김동우',team:'기업지원팀',date:'12/9',title:'[Claude Code] 수임료 안내문 이슈 이어받기. 담당 이슈 현황 파악을 요청한 뒤 이어받아 전체를 처…',body:'[Claude Code] 31개 세션(자동·예약 실행 제외). (1) 임채종합: 개발 워커에 PR1·PR2를 맡기고 확인→검수통과→PR→머지→DB적용 단계를 지시하며 진행. 로컬 MySQL Workbench·환경변수 구성 방법도 질의. (2) 요율수집(6e1dc06d): 수집 결과를 새 표에 남기는 변경을 개발·재시험(1,463건 통과)·hq gate까지 진행. (3) 수임료 안내문 CH-0025: 이어받기 후 전체 재기획, P0 적용잠금 개발·검수 화면, 화면 개선 시안(상태 4종). (4) 어드민 고도화 시안 v0.2(사업장별→…',tool:'Claude',score:9},
       {name:'박희랑',team:'노무관리팀',date:'12/9',title:'[추측·흔적 기반] 쁨글로벌의원(제주점) 김나원 퇴사자 처리(15:46~16:48)가 오늘 가장 활용도 높은…',body:'[추측·흔적 기반] 박희랑 본인 메모 페이지(A)에는 이번 집계 기간 해당 기록이 없어(마지막 메모 2026-11-03), 아래는 전부 Slack 채널 #박희랑-급여ai(C, 봇 페르소나 \'권설옥 부장\' — 응답 말미 \'Worked for Xm · claude-opus-5-5\' 서명으로 Claude 구동 확인)에서 확인된 흔적을 근거로 재구성함. [집계 기간: 2026-12-08(화) 17:00 ~ 2026-12-09(수) 17:10 KST, 채널 전체 메시지(최상위 스레드 8건) 전수 확인] ① [사실] 쁨글로벌의원(제주점) 퇴…',tool:'Claude',score:9},
       {name:'조하늘',team:'기업지원팀',date:'12/9',title:'[의견] 5개 사업장 스크래핑 → 어드민 교차확인 → 노션 속성 6종(기업규모·표준산업분류·산재보험업종코드…',body:'[사실] 재구성 근거: dowon-bojo(GIJI) DM(D0C81HT2KP1, 이 예약 실행 환경에서 조회됨). 세션 원문 도구 미제공으로 봇 대화 기반 재구성. ▶ [사실] 08:14 5개 사업장 스크래핑 자료를 어드민에서 확인해 노션에 기업규모·대분류/세분류 표준산업·산재보험업종코드·성장유망업종·상시근로자수를 채우도록 GIJI에 지시. ▶ [사실] 08:19·08:26 고용산재대리인선임신고서 합본 PDF 생성 등 묶음 승인 3건·7건 처리(라인디자인·앙팡크리에이티브·와이이엠 2쪽 합본 생성). ▶ [사실] 10:51 NAS…',tool:'Claude',score:9},
@@ -1118,10 +1119,10 @@ let AI_MVP_DATA = {
   /* [v8 인사팀] 팀별 활용 분포 — 이번 달 누적 일지 건수 (내림차순)
      주: 급여파트는 노무관리팀에 합산 (TEAM_ALIAS) */
   weeklyGrid: [
-    {team:'기업지원팀', total:11, avgRate:52, weekEntries:21, daily:[
+    {team:'기업지원팀', total:11, avgRate:55, weekEntries:23, daily:[
       {dateStr:'2026-12-07', used:6, entries:8, rate:55, isFuture:false},
       {dateStr:'2026-12-08', used:6, entries:7, rate:55, isFuture:false},
-      {dateStr:'2026-12-09', used:5, entries:6, rate:45, isFuture:false},
+      {dateStr:'2026-12-09', used:6, entries:8, rate:55, isFuture:false},
       {dateStr:'2026-12-10', used:0, entries:0, rate:0, isFuture:true},
       {dateStr:'2026-12-11', used:0, entries:0, rate:0, isFuture:true}
     ]},
@@ -3020,7 +3021,7 @@ const newC=[{team:'자문팀',cat:'노동사건'},{team:'건설팀',cat:'건설�
 const newP=[{co:'(주)강동엔지니어링',amt:3300000},{co:'에스원월드',amt:1100000},
   {co:'머니무브(주)',amt:2200000},{co:'정형외과의원',amt:220000},
   {co:'마틸다네일샵',amt:2200000},{co:'거산테크',amt:550000}];
-let ci=0,pi=0,ctT=2,pmT=69,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
+let ci=0,pi=0,ctT=2,pmT=73,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
 function now(){return new Date().toTimeString().slice(0,5);}
 
 function pushContract(){const d=newC[ci%newC.length];ci++;d.time=now();const prev=ctT;ctT++;
