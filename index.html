@@ -1104,61 +1104,60 @@ let AI_MVP_DATA = {
   ],
   /* [v8 인사팀] 베스트 사례 — 전일 작성 일지 중 점수 높은 순으로 회전 */
   bestCases: [
-      {name:'김동우',team:'기업지원팀',date:'12/10',title:'[Claude Code] NAS CPU가 98%까지 오른 사례를 알려주며 원인을 물은 데서 시작해, 부하를…',body:'[Claude Code] 수임료 안내(CH-0025): 업무 PDF·기존 생성기 HTML을 자료로 주고, 수임료를 건별 계산한다는 업무 규칙을 설명 → 산식 엔진·원본 데이터 묶음·임채 화면·적용제외 검증 엔진을 여러 작업 에이전트에 나눠 개발. 시나리오 30개와 가명 실사례 10곳으로 예외 발생을 재현. P3 임채 화면은 검수 빌드가 다른 세션과 겹쳐 재검수 필요. [Claude Code] 적용제외 등기기간 2건 중 1건 누락: 이슈·등기부·고용현황 자료로 원인 확인 → 업무 판단(단절이 있으면 별개 기간) 반영 → 브라우저 검수…',tool:'Claude',score:9},
-      {name:'박희랑',team:'노무관리팀',date:'12/10',title:'[추측·흔적 기반] 13:12~14:28 위하고 업로드·임금대장기재사항 일괄 생성 스레드 — 20여 개 사업…',body:'[추측·흔적 기반] 재구성 근거: 박희랑 AI 활용 메모 페이지에는 집계기간(12/9 17:00~12/10 17:09 KST) 내 기록이 없어(마지막 메모 11/3자) Slack 채널 #박희랑-급여ai(박희랑 본인 발신 메시지 전수)를 근거로 재구성함. 이 채널은 박희랑이 AI 동료 페르소나 \'권설옥 부장\'(응답마다 \'Worked for Xm Ys · claude-opus-5-5\' 표기가 붙음)에게 업무를 지시하는 전용 채널임. ① [사실] 11:13~13:16 바르다임병원 의사 윤경동 원장 퇴사 처리 — 인사카드·노션 취득/상실D…',tool:'Claude',score:9},
-      {name:'조하늘',team:'기업지원팀',date:'12/10',title:'[사실] 14:33 "나스에 넣어뒀으니 노션에 올리고, 기초정보 읽어서 노션 정리도 진행"라는 한 줄 지시로…',body:'[사실] 재구성 근거: dowon-bojo(GIJI) DM(D0C81HT2KP1, 이 예약 실행 환경에서 조회됨) — 세션 원문 조회 도구 미제공으로 봇 대화 기반 재구성. [사실] 14:33 조하늘→GIJI 직접 지시: "나스에는 넣어뒀으니까 노션에 올리고, 기초정보 읽어서 노션 정리도 진행" → 14:35 묶음 승인 2건 반영 완료. [사실] 16:13 NAS 신규 사업장 폴더 생성 승인 #8682(요청자·승인 조하늘): 광양농업협동조합_4168201592 + 하위 19개 생성, 오류 0. [사실] 14:42 메일 초안 생성 —…',tool:'Claude',score:8},
-      {name:'함지우',team:'기업지원팀',date:'12/10',title:'(주)운트바이오 퇴직연금 검토: 첨부 자료로 검토를 맡긴 뒤 산재보험 기준이 맞는지, 신청연도별 직전연도말…',body:'GIJI 요청 23건(예약 자동 실행 3건, 이어서 진행 요청 7건 포함) - 정기 점검: 4대보험 접수 건 처리확인, 적용제외 대상 사업장 점검, 발송메일 기록 - 임채 검토: 첨부 자료로 연말 기준 지급대상 인원과 퇴직연금 가입 대조, 기준 재확인 - 적용제외: 재검토 요청, 등기기간 처리 방식 확인 및 판정 기준 전달 - 파일 확인: 통장사본 위치 찾기, 최근 3개월 회신분의 NAS 미업로드 점검 요청 - 신청 가능 여부: 기존 신청 이력이 있는 건의 신청 금액 근거 확인 - 메일 초안: 지원금 자료요청, 대리인 갱신 안내',tool:'Claude',score:8},
-      {name:'권은정',team:'노무관리팀',date:'12/10',title:'[사실] 12-09 18:43 돋움병원 11월 작업본과 업체 급여자료 두 파일을 @로 지정하며 "맞는지 봐줘…',body:'[사실] 대화 세션 5건(12-09 18:27~19:17, 12-10 13:11~15:16), 사용자 직접 입력 발화 22턴(작업 지시·질문 기준; 알림·요약 자동 메시지 포함 원시 집계). [사실] 도구 사용: PowerShell 39, 계획표 14, 마무리 9, Read 4, 법령 조문 조회 4, Write 3, Edit 3, ToolSearch 3, Grep 2, WebSearch 1(총 10종). [사실] 지시 방식: 작업본·급여자료 파일 경로를 @로 직접 지정하고 "4대보험은 안맞아도 일단 냅두고"처럼 검수 제외 범위를 미…',tool:'Claude',score:7.8},
-      {name:'허혜진',team:'노무관리팀',date:'12/10',title:'[사실] 속초식자재마트(조양동) 퇴사자 발생에 따라 11월 급여대장 수정본과 이직확인서 취소요청 공문을 함께…',body:'[사실] 확인 산출물: 급여대장(.xlsx 발송본)·급여명세서(.pdf)·퇴직금산정서(.pdf)가 각 송부 메일 첨부로 확인됨(4개 사업장). [추측] 급여대장 작성·수정, 급여명세서 산출, 퇴직금 산정, 자문료(급여인원 변동비) 계산 과정에 급여AI/AI 보조를 활용한 것으로 추정. [불확실] AI 보조 여부·범위는 산출물로부터의 추정이며 직접 확인 불가.',tool:'Claude',score:7},
-      {name:'정보람',team:'기업지원팀',date:'12/10',title:'[추측] 부산금사요양병원 출산육아기 대체인력 건 — 사업장이 보낸 직원 명단 엑셀을 검토해 기존 후보로는 진…',body:'[불확실] 코워크 세션 조회 도구(session_info)가 이번 실행 환경에 로드되지 않아 소스 A(세션) 확인 불가. [사실] 업무일지 기준 오늘 18건: 출산육아기 간접 지원금 신청 2건(이맥시스디지털스튜디오·다래비젼), 청일도 1회차 신청(금정나라요양병원), 자료요청·회신·검토 각 3건, 사업장 소통 3건(올댓마케팅그룹·부산금사요양병원·더조은플란트치과의원), 보리마을도곡너싱홈 청일도 검토, 재스크래핑, 올댓마케팅 대리인 갱신. [추측] 서류요청 메일, 대체인력 검토, 급여대장·이체확인증 검토는 등록된 도원 스킬(대체인력 확인…',tool:'Claude',score:6},
-      {name:'이새봄',team:'HR사업본부',date:'12/10',title:'[추측] LG화학 조사 절차 안내 메일: 6월 합의한 조사 프로세스를 기준으로 실제 처리 건의 소요 기간(의…',body:'[문서·자문/B경로] [추측] LG화학 조사 절차 안내 메일은 절차표(8단계)와 가~아 항목별 \'기간이 달라질 수 있는 경우\'를 정리한 구조화 문서로, AI 작성 보조 산출물로 판단됨(산출물 기반 재구성). [사건/B경로] [사실] 쁨글로벌의원 재심 대리인 서류 제출 메일은 짧은 정형 송부 메일로 AI 활용 흔적은 확인되지 않음. [불확실] A경로(대화 원문)는 클라우드 실행 환경에 세션 조회 도구가 없어 확인 불가. [사실] C경로 메모리는 오늘 갱신 파일 없음.',tool:'Claude',score:5},
-      {name:'곽대영',team:'기업지원팀',date:'12/10',title:'[사실] 일괄 판정에서 주하(청일도) 1회차 건을 짚은 부분: 12-10 대영님이 보낸 1회차 자료요청 메일…',body:'[사실] 오늘 세션 1건(직접 대화 0건). 평일 17시 지원금 일괄 판정 자동 루틴 실행: 담당 230곳 중 판정 가능 191곳, 판정 41건 → 할 일 6건 표 산출(나라엔퍼스·웰크론 고령자 25년 4분기 마감 12-31, 한가족요양병원 출산육아기 재요청, 하나회계법인 자체신청 여부 확인, 나성의료재단 고령자·대체인력 지급확인). S3 14건은 미처리. 읽기 전용 실행으로 Draft·Notion 수정 없음.',tool:'Claude',score:2}
+      {name:'김동우',team:'기업지원팀',date:'12/11',title:'[Claude Code] 지원금 대상자 관리 합본 설계. 「새 팝업은 최소화하고 한 페이지, 얕은 뎁스로」,…',body:'[Cowork] 조회 불가(봇 실행) [Claude Code] ① 어드민 정렬: 결과보고서 표 8개·데이터뷰어 표 20개의 헤더 정렬 규칙을 한 곳으로 모으고, 서버 정렬 3건을 별도 작업자에게 맡김. 최신 main 병합 후 정렬 시험 1,250건 통과, 검수통과 기록(PR 전 점검은 남음). [Claude Code] ② 고령자 계속고용: 요청자 답변(친족·외국인 제외, 가장 높은 정년 적용과 경고)을 반영해 로컬 커밋, 지정 시험 212건 통과. 배포 전. [Claude Code] ③ 수임료 안내문: CI 통합 시험 실패 2건(외…',tool:'Claude',score:9},
+      {name:'조하늘',team:'기업지원팀',date:'12/11',title:'[사실] 14:42 지원금 재검토 — 9개 사업장별 상세 진행상황(가능금액 유무·부정수급 이슈·대체인력 등)…',body:'[사실] 재구성 근거: dowon-bojo(GIJI) DM(D0C81HT2KP1, 이 예약 실행 환경에서 조회됨) — 세션 원문 조회 도구 미제공으로 봇 대화 기반 재구성. [사실] 지원금 재검토: 임실새마을금고·나은시스템(주)·우리사랑복지센터·오송새마을금고·정신전자·상록수요양병원·(주)케이건설연구원·(의)아산유리의료재단·우치과의원 등 사업장별 가능금액·부정수급·대체인력 현황을 GIJI에 전달, \'지원금 재검토\'로 노션 진행상황 정리 및 승인카드 묶음 처리 지시(반영 9건). [사실] NAS 사업장 폴더 2곳 생성·승인: 성남제일한…',tool:'Claude',score:9},
+      {name:'김우석',team:'기업지원팀',date:'12/11',title:'[사실] 13:49~15:12 나사렛종합병원 출산육아기 자료요청 메일: 스킬로 요청 → 노션 접수가부 수식…',body:'[사실] 클로드 코드 4세션·사용자 질문 9건(09:31~16:00). ① 유효사업장 정리: 서브에이전트로 청일도 3개년 노션 덤프 후 담당자별 집계(김우석 7.3억·260명, 나사렛 3.28억·70명) ② 나사렛 메일: /subsidy-request-email-kr 스킬 호출 → 노션 조회한도·Chrome 미연결 시 앱 내 브라우저로 [접수가능] 뷰 수식값 직접 판독 → Gmail 초안 생성 후 2회 재작성(근로계약서·가족관계증명서·급여자료 범위 규칙 반영) ③ 메일·노션·슬랙·클로드 기록 종합해 하반기 자기평가 초안 ④ 주간 업…',tool:'Claude',score:8},
+      {name:'박희랑',team:'노무관리팀',date:'12/11',title:'[추측·흔적 기반] 12/11 11:39~12:21 쁨글로벌의원(부산점) 퇴직연금(DC) 추계액 전체 재계산…',body:'[추측·흔적 기반] 재구성 근거: 메모 페이지에 집계기간(12/10 17:00~12/11 실행시각 KST) 내 기록 없음(마지막 메모 11/3자). Slack #박희랑-급여ai 채널(박희랑 본인 발신, 집계기간 내 약 30건: 12/10 17:19 1건 + 12/11 09:41~12:24 29건)을 근거로 재구성함. 상대 \'권설옥 부장\'(U0CBAU08Q2V) 응답 말미마다 "Worked for Xm Ys · claude-opus-5-5" 표기. ①[사실] 12/10 17:19(이전부터 이어진 스레드)~12/11 11:45~12:…',tool:'Claude',score:8},
+      {name:'함지우',team:'기업지원팀',date:'12/11',title:'장림동새마을금고 가입자 명부만으로는 퇴직금 대상자의 가입 여부를 확인할 수 없자, 같은 대신증권 가입 사업장…',body:'직접 요청 21건, 예약 자동 실행 3건(접수완료 처리확인, 적용제외 진행 점검, 보낸 메일 진행상황 기록). - 검토: 광양농협 4대보험 최초 검토 요청 후 등본 기준 재확인 - 자료 탐색: 대신증권 가입자 명부 회신 사례 메일 검색, 효담요양병원 퇴직연금 가입기관 조회 - 문서 작성: 대리인 갱신 관련 메일 2건, 임채 자료요청 메일 초안 1건, 주간회의록 후기 작성 요청(더 자세하게 보완 요청) - 목록 정리: 첨부 기반 사업장 목록 확인(누락 지적), 문자 발송 대상 추리기 - 활용 방법 확인: 업무일지에 다른 슬랙 방 지시…',tool:'Claude',score:8},
+      {name:'이새봄',team:'HR사업본부',date:'12/11',title:'[추측] 김해정 드퀘르벵 불승인 재심사청구 방향 정리: 질판위 경유 처분이라 심사 없이 재심사로 직행(산재보…',body:'[사건/B경로] [추측] 김해정 산재 사건 하위 「2026.12.11. 재심사청구 방향 정리」 페이지는 산재보험법 제106조 제1항 단서·제49조·제112조, 시행령 별표3 제2호 가목·나목, 대법원 2023.4.13. 선고 2022두47391 판결 인용과 불승인 이유별 반박표·약점·정보공개 회신 확인 항목 구조를 갖춰 AI 산출물로 판단됨(산출물 기반 재구성). [문서/B경로] [추측] 산재보상센터 승인사례 130번 원고(docx)와 결정통지서·휴업급여 알림 마스킹 처리본은 원고 작성자 이새봄으로, 기존 승인사례 게시 형식(118…',tool:'Claude',score:7},
+      {name:'이성미',team:'노무관리팀',date:'12/11',title:'[추측] 10월분 근로내용확인신고 누락 방지 자동화 팀 시범운영 결과를 단기·장기 운영안까지 묶은 Claud…',body:'[사실] Claude Slides 아티팩트 \'근로내용확인신고 누락 방지 자동화 — 10월분 팀 시범운영 결과와 단기·장기 운영안\'이 오늘 업데이트됨(16:22 KST 열람). [추측] 어제(12/10) 만든 \'근로내용확인신고 누락 방지 자동화\' 덱을 바탕으로 시범운영 결과와 단기·장기 운영안을 보강한 보고용 발표자료를 Claude로 작성한 것으로 보임. [사실] 오늘 본인이 AI로 작성한 노션 페이지는 검색에서 확인되지 않음.',tool:'Claude',score:7},
+      {name:'허혜진',team:'노무관리팀',date:'12/11',title:'[사실] 속초식자재마트(조양동) 11월 급여대장을 \'최종본\'으로 확정해 2개 수신처로 송부(초안→수정→최종…',body:'[사실] 확인된 산출물: 속초식자재마트(조양동) 11월 급여대장 최종본(xlsx) 작성·송부, 우리홈마트 2027년 최저임금 산정 파일 작성·송부. [추측] 급여대장 작성·검증 및 최저임금 반영 과정에서 평소 업무패턴상 AI 보조(수식·항목 검증·산정)를 활용했을 가능성 추정(산출물만으로는 직접 확인 불가).',tool:'Claude',score:4}
     ],
-  bestCaseRangeLabel: '12/10',
+  bestCaseRangeLabel: '12/11',
   /* [v8 인사팀] 팀별 활용 분포 — 이번 달 누적 일지 건수 (내림차순)
      주: 급여파트는 노무관리팀에 합산 (TEAM_ALIAS) */
   weeklyGrid: [
-    {team:'기업지원팀', total:11, avgRate:57, weekEntries:32, daily:[
+    {team:'기업지원팀', total:11, avgRate:53, weekEntries:38, daily:[
       {dateStr:'2026-12-07', used:6, entries:8, rate:55, isFuture:false},
       {dateStr:'2026-12-08', used:7, entries:8, rate:64, isFuture:false},
       {dateStr:'2026-12-09', used:6, entries:9, rate:55, isFuture:false},
-      {dateStr:'2026-12-10', used:6, entries:7, rate:55, isFuture:false},
-      {dateStr:'2026-12-11', used:0, entries:0, rate:0, isFuture:true}
+      {dateStr:'2026-12-10', used:6, entries:8, rate:55, isFuture:false},
+      {dateStr:'2026-12-11', used:4, entries:5, rate:36, isFuture:false}
     ]},
-    {team:'노무관리팀', total:10, avgRate:30, weekEntries:30, daily:[
+    {team:'노무관리팀', total:10, avgRate:30, weekEntries:37, daily:[
       {dateStr:'2026-12-07', used:3, entries:7, rate:30, isFuture:false},
       {dateStr:'2026-12-08', used:3, entries:8, rate:30, isFuture:false},
       {dateStr:'2026-12-09', used:3, entries:8, rate:30, isFuture:false},
       {dateStr:'2026-12-10', used:3, entries:7, rate:30, isFuture:false},
-      {dateStr:'2026-12-11', used:0, entries:0, rate:0, isFuture:true}
+      {dateStr:'2026-12-11', used:3, entries:7, rate:30, isFuture:false}
     ]},
-    {team:'HR사업본부', total:8, avgRate:13, weekEntries:15, daily:[
+    {team:'HR사업본부', total:8, avgRate:13, weekEntries:19, daily:[
       {dateStr:'2026-12-07', used:1, entries:3, rate:13, isFuture:false},
       {dateStr:'2026-12-08', used:1, entries:4, rate:13, isFuture:false},
       {dateStr:'2026-12-09', used:1, entries:4, rate:13, isFuture:false},
       {dateStr:'2026-12-10', used:1, entries:4, rate:13, isFuture:false},
-      {dateStr:'2026-12-11', used:0, entries:0, rate:0, isFuture:true}
+      {dateStr:'2026-12-11', used:1, entries:4, rate:13, isFuture:false}
     ]},
     {team:'경영지원팀', total:3, avgRate:0, weekEntries:0, daily:[
       {dateStr:'2026-12-07', used:0, entries:0, rate:0, isFuture:false},
       {dateStr:'2026-12-08', used:0, entries:0, rate:0, isFuture:false},
       {dateStr:'2026-12-09', used:0, entries:0, rate:0, isFuture:false},
       {dateStr:'2026-12-10', used:0, entries:0, rate:0, isFuture:false},
-      {dateStr:'2026-12-11', used:0, entries:0, rate:0, isFuture:true}
+      {dateStr:'2026-12-11', used:0, entries:0, rate:0, isFuture:false}
     ]},
     {team:'대외협력팀', total:3, avgRate:0, weekEntries:0, daily:[
       {dateStr:'2026-12-07', used:0, entries:0, rate:0, isFuture:false},
       {dateStr:'2026-12-08', used:0, entries:0, rate:0, isFuture:false},
       {dateStr:'2026-12-09', used:0, entries:0, rate:0, isFuture:false},
       {dateStr:'2026-12-10', used:0, entries:0, rate:0, isFuture:false},
-      {dateStr:'2026-12-11', used:0, entries:0, rate:0, isFuture:true}
+      {dateStr:'2026-12-11', used:0, entries:0, rate:0, isFuture:false}
     ]},
     {team:'기금팀', total:1, avgRate:0, weekEntries:0, daily:[
       {dateStr:'2026-12-07', used:0, entries:0, rate:0, isFuture:false},
       {dateStr:'2026-12-08', used:0, entries:0, rate:0, isFuture:false},
       {dateStr:'2026-12-09', used:0, entries:0, rate:0, isFuture:false},
       {dateStr:'2026-12-10', used:0, entries:0, rate:0, isFuture:false},
-      {dateStr:'2026-12-11', used:0, entries:0, rate:0, isFuture:true}
+      {dateStr:'2026-12-11', used:0, entries:0, rate:0, isFuture:false}
     ]}
   ],
   /* [v41] weeklyGrid와 함께 항상 갱신 — 없으면 Sheets 동기화 시 v40 보존 로직이 무력화됨 */
