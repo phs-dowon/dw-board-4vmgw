@@ -856,7 +856,7 @@ body{background:var(--bg);color:var(--text-primary);font-family:'Pretendard Vari
       <div class="col-inner" id="contractFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
     <div class="dual-col">
-      <div class="col-hdr"><div class="col-dot" style="background:var(--cyan)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">💰</span> 입금 완료 라이브</div><div class="col-cnt" id="pmTotal">153</div><div class="col-u">건</div></div><div class="col-monthly" data-card="payment"><span class="col-monthly-data">1월 370건 · 2월 377건 · 3월 459건 · 4월 559건 · 5월 423건 · 6월 447건 · 7월 438건 · 8월 424건 · 9월 420건 · 10월 422건 · 11월 366건 · 12월 153건</span><span class="col-monthly-tail">2026년</span></div>
+      <div class="col-hdr"><div class="col-dot" style="background:var(--cyan)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">💰</span> 입금 완료 라이브</div><div class="col-cnt" id="pmTotal">155</div><div class="col-u">건</div></div><div class="col-monthly" data-card="payment"><span class="col-monthly-data">1월 370건 · 2월 377건 · 3월 459건 · 4월 559건 · 5월 423건 · 6월 447건 · 7월 438건 · 8월 424건 · 9월 420건 · 10월 422건 · 11월 366건 · 12월 155건</span><span class="col-monthly-tail">2026년</span></div>
       <div class="col-inner" id="paymentFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
   </div>
@@ -1071,11 +1071,11 @@ function cItem(d,i,isNew){const e=document.createElement('div');e.className='fi'
 cHist.forEach((d,i)=>$('contractFeed').appendChild(cItem(d,i)));
 
 const pHist = [
+  {co:'송*드*재*병*',amt:6480000,time:'12/16'},
+  {co:'(주)태*에*앤*',amt:165000,time:'12/16'},
   {co:'태*건*㈜',amt:330000,time:'12/15'},
   {co:'성*건*',amt:242000,time:'12/15'},
-  {co:'예*3*5*방*원',amt:3696000,time:'12/14'},
-  {co:'안*새*을*고',amt:3275800,time:'12/14'},
-  {co:'경*북*안*노*전*요*병*',amt:1188000,time:'12/14'}
+  {co:'예*3*5*방*원',amt:3696000,time:'12/14'}
 ];
 function pItem(d,i,isNew){const e=document.createElement('div');e.className='fi';
   e.innerHTML=`<div class="fi-status" style="background:var(--cyan)"></div><div class="fi-info"><div class="fi-team">${d.co}</div><div class="fi-meta">입금 완료 · ${d.time||'방금'}</div></div>${isNew?'<span class="fi-new">NEW</span>':''}<div class="fi-amt">${fmt(d.amt)}</div>`;
@@ -1107,6 +1107,7 @@ let AI_MVP_DATA = {
   bestCases: [
       {name:'김동우',team:'기업지원팀',date:'12/16',title:'[Claude Code] ERP 시안 작업. 「접수페이지가 노션에서 너무 벗어났고, 대상자 하위에서 직접 컨…',body:'[Claude Code] ① ERP 시안: 대상자 하위에서 직접 조작(대체인력 후보 추천·확정), 펼침 구조, 접수 탭(노션 접수 DB 구조 대조), 고령자 계속고용·지역고용촉진, 결과보고서 검토 흐름을 요청 → 병렬 워커가 화면을 나눠 만들고 자동 검사로 확인. 단계별 실무가이드도 별도 작성. [Claude Code] ② 수임료 정산: 임채(P3)·적용제외(P5) 화면 검수 → 머지 → DB 적용. 수임료 안내문은 함지우 양식 표준을 따르고, 문장 원문을 직접 확인하는 시험 추가. [Claude Code] ③ Sentry 3P:…',tool:'Claude',score:9},
       {name:'조하늘',team:'기업지원팀',date:'12/16',title:'[의견] \'나스에서 경상북도안동노인전문요양병원 출산육아기 자료 중 전혜미·박경민 근로계약서 확인 가능?\'처럼…',body:'[사실] 재구성 근거: dowon-bojo(GIJI) DM(이 예약 실행 환경에서 조회됨). 세션 원문 조회 도구 미제공으로 봇 대화를 1차 근거로 재구성함. | [사실] NAS 신규 사업장 폴더 생성을 하루 다건 요청·승인: 현대개발(주)·(주)유심천레저산업(#9015), 우리척병원(#9019), 대한약품공업(주)(#9056), (주)제이앤피플러스(#9077), (주)피제이에이치코리아(#9094) — 총 6곳 생성(승인 \'조하늘\'). | [사실] (주)신광이엔지·대한약품공업(주) 일부는 동명/동일번호 기존 폴더 존재로 자동 건너뜀…',tool:'Claude',score:9},
+      {name:'길경찬',team:'기업지원팀',date:'12/16',title:'이날의 핵심은 AI의 용어 오인을 본인이 한 문장으로 잡아낸 장면이다 — 「결과보고서 발…',body:'[사실] 이슈 368건 전수검색에서 AI가 \'특고\'를 특수형태근로종사자로 읽어 무관한 3건을 가져오고 \'미등록\' 결론까지 냈으나, 본인이 「특별고용촉진이라는 예전에 한시적으로 신청 가능했던 지원금이야」로 용어를 바로잡아 재검색 → 이슈 fc804f31 올바른 전제로 등록. [사실] 「웹으로 업종코드 분류에 관한 공식 자료 확인부터」 지시로 고용보험법 시행령 [별표 1] 원문을 확인해 제조업 500명 기준을 근거화…',tool:'Claude',score:9},
       {name:'박희랑',team:'노무관리팀',date:'12/16',title:'[추측·흔적 기반] 16:13~16:18 위하고(WEHAGO) 업로드 차봉주 급여내역 과세 오류 검증 건 —…',body:'[추측·흔적 기반] 재구성 근거: 메모 페이지(박희랑 AI 활용 메모)에 집계기간(12/15 17:00~12/16 실행시각 KST) 내 기록 없음(마지막 메모 11/3자, 기간 외). Slack #박희랑-급여ai 채널(박희랑 본인 발신, 집계기간 내 전량 2026-12-16(수) 11:21~17:03 KST; 12/15(화) 17:00~24:00 및 12/16 00:00~11:21 KST 사이 발신 메시지는 없음)과 #노무관리팀_업무소통 채널(15:22 이모지 반응 1건, AI 관여 흔적 없음)을 근거로 재구성함. 상대 \'권설옥 부…',tool:'Claude',score:8},
       {name:'함지우',team:'기업지원팀',date:'12/16',title:'임채 자료요청 업무 설명 문단을 팀장님 피드백에 맞춰 \'최초 연락 사업장에 진행 중이라고 말해도 되나\'처럼…',body:'GIJI에 23건 요청(예약 자동 실행 3건 포함). - 문안 다듬기: 임채 자료요청 업무 설명 문단을 팀장님 피드백 기준으로 반복 수정·비교(09:38~14:33) → 확정본 템플릿 교체 요청(당일 반영), 작성 규칙으로 저장 - 메일 초안: 임채 자료요청(대성창업투자, 발송), 청일도 즉시분 자료요청(대산새마을금고) - 안내 정리: 적용제외 취득취소 입증서류 요청 안내 - 정보 찾기: 관할 고용센터 연락처, 인증서 pfx 변환 방법 - 방향 상담: 자료요청 메일 업무 설명 수준(임채 → 팀 업무 전반) - 정기 점검(예약): 접…',tool:'Claude',score:8},
       {name:'이새봄',team:'HR사업본부',date:'12/16',title:'[추측] 에스앤제이랩 피플팀의 5개 질의(의결 순서, 서류·신고·등기, 연내/내년 절차 구분, 올해 사용 가…',body:'[자문/기금/B경로] [추측] 에스앤제이랩 출연 절차 회신 메일은 결론 선제시 → 가~바 항목 구조, 근로복지기본법 제56조·제62조, 시행령 제35조·제42조·제45조·제46조 및 정관 조항 인용, 기한 계산(12/31 입금 시 보고기한 2027.1.21.)이 포함되어 AI 보조 작성으로 판단함(산출물 기반 재구성). [급여·세무/B경로] [추측] LG화학 정산 회신은 lgchem-invoice 스킬 형식(건별 조사비+출장비, 공급가액·부가세·청구합계, 1,000만원 미만)과 일치함. [사실] 산식 재계산 결과 일치(3,700,0…',tool:'Claude',score:7},
@@ -1117,10 +1118,10 @@ let AI_MVP_DATA = {
   /* [v8 인사팀] 팀별 활용 분포 — 이번 달 누적 일지 건수 (내림차순)
      주: 급여파트는 노무관리팀에 합산 (TEAM_ALIAS) */
   weeklyGrid: [
-    {team:'기업지원팀', total:11, avgRate:52, weekEntries:23, daily:[
+    {team:'기업지원팀', total:11, avgRate:55, weekEntries:25, daily:[
       {dateStr:'2026-12-14', used:6, entries:8, rate:55, isFuture:false},
       {dateStr:'2026-12-15', used:6, entries:9, rate:55, isFuture:false},
-      {dateStr:'2026-12-16', used:5, entries:6, rate:45, isFuture:false},
+      {dateStr:'2026-12-16', used:6, entries:8, rate:55, isFuture:false},
       {dateStr:'2026-12-17', used:0, entries:0, rate:0, isFuture:true},
       {dateStr:'2026-12-18', used:0, entries:0, rate:0, isFuture:true}
     ]},
@@ -3019,7 +3020,7 @@ const newC=[{team:'자문팀',cat:'노동사건'},{team:'건설팀',cat:'건설�
 const newP=[{co:'(주)강동엔지니어링',amt:3300000},{co:'에스원월드',amt:1100000},
   {co:'머니무브(주)',amt:2200000},{co:'정형외과의원',amt:220000},
   {co:'마틸다네일샵',amt:2200000},{co:'거산테크',amt:550000}];
-let ci=0,pi=0,ctT=3,pmT=153,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
+let ci=0,pi=0,ctT=3,pmT=155,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
 function now(){return new Date().toTimeString().slice(0,5);}
 
 function pushContract(){const d=newC[ci%newC.length];ci++;d.time=now();const prev=ctT;ctT++;
