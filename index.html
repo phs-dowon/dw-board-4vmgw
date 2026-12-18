@@ -1072,10 +1072,10 @@ cHist.forEach((d,i)=>$('contractFeed').appendChild(cItem(d,i)));
 
 const pHist = [
   {co:'남*호*(현금영수증)',amt:2538640,time:'12/17'},
-  {co:'송*드*재*병*',amt:6480000,time:'12/16'},
-  {co:'(주)태*에*앤*',amt:165000,time:'12/16'},
-  {co:'신*피*에*(주)',amt:2985400,time:'12/16'},
-  {co:'태*건*㈜',amt:330000,time:'12/15'}
+  {co:'(주)윤*',amt:275000,time:'12/17'},
+  {co:'(의)영*의*재*',amt:1320000,time:'12/17'},
+  {co:'양*새*을*고',amt:297000,time:'12/17'},
+  {co:'송*드*재*병*',amt:6480000,time:'12/16'}
 ];
 function pItem(d,i,isNew){const e=document.createElement('div');e.className='fi';
   e.innerHTML=`<div class="fi-status" style="background:var(--cyan)"></div><div class="fi-info"><div class="fi-team">${d.co}</div><div class="fi-meta">입금 완료 · ${d.time||'방금'}</div></div>${isNew?'<span class="fi-new">NEW</span>':''}<div class="fi-amt">${fmt(d.amt)}</div>`;
