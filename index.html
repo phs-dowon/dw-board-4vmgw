@@ -856,7 +856,7 @@ body{background:var(--bg);color:var(--text-primary);font-family:'Pretendard Vari
       <div class="col-inner" id="contractFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
     <div class="dual-col">
-      <div class="col-hdr"><div class="col-dot" style="background:var(--cyan)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">💰</span> 입금 완료 라이브</div><div class="col-cnt" id="pmTotal">228</div><div class="col-u">건</div></div><div class="col-monthly" data-card="payment"><span class="col-monthly-data">1월 370건 · 2월 377건 · 3월 459건 · 4월 559건 · 5월 423건 · 6월 447건 · 7월 438건 · 8월 424건 · 9월 420건 · 10월 422건 · 11월 508건 · 12월 228건</span><span class="col-monthly-tail">2026년</span></div>
+      <div class="col-hdr"><div class="col-dot" style="background:var(--cyan)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">💰</span> 입금 완료 라이브</div><div class="col-cnt" id="pmTotal">265</div><div class="col-u">건</div></div><div class="col-monthly" data-card="payment"><span class="col-monthly-data">1월 370건 · 2월 377건 · 3월 459건 · 4월 559건 · 5월 423건 · 6월 447건 · 7월 438건 · 8월 424건 · 9월 420건 · 10월 422건 · 11월 507건 · 12월 265건</span><span class="col-monthly-tail">2026년</span></div>
       <div class="col-inner" id="paymentFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
   </div>
@@ -1071,11 +1071,11 @@ function cItem(d,i,isNew){const e=document.createElement('div');e.className='fi'
 cHist.forEach((d,i)=>$('contractFeed').appendChild(cItem(d,i)));
 
 const pHist = [
-  {co:'창*이*지',amt:110000,time:'12/22'},
-  {co:'삼*유*',amt:120300,time:'12/22'},
-  {co:'(주)하*로*스',amt:99000,time:'12/22'},
-  {co:'김*수*(현금영수증)',amt:110000,time:'12/21'},
-  {co:'황*요*병*',amt:594000,time:'12/21'}
+  {co:'알*티*우*',amt:82500,time:'12/23'},
+  {co:'(주)케*피*운',amt:165000,time:'12/23'},
+  {co:'주식회사 이*건*',amt:330000,time:'12/23'},
+  {co:'알*티*우*',amt:82500,time:'12/23'},
+  {co:'주식회사 비*지',amt:462000,time:'12/23'}
 ];
 function pItem(d,i,isNew){const e=document.createElement('div');e.className='fi';
   e.innerHTML=`<div class="fi-status" style="background:var(--cyan)"></div><div class="fi-info"><div class="fi-team">${d.co}</div><div class="fi-meta">입금 완료 · ${d.time||'방금'}</div></div>${isNew?'<span class="fi-new">NEW</span>':''}<div class="fi-amt">${fmt(d.amt)}</div>`;
@@ -1108,6 +1108,7 @@ let AI_MVP_DATA = {
       {name:'김동우',team:'기업지원팀',date:'12/23',title:'[Claude Code] admin_fe 성능 측정 세션: 사업장 6,040곳 규모에서 화면 13개를 5회씩…',body:'[Claude Code] 오늘 53개 세션. (1) DOA-Knowledge: 박정현 팀장 퇴사로 인계된 이슈 안내 업무를 도아 명의로 옮기는 설계를 단계별로 확인하고 승인 카드로 결정(AWS 알림에 내 메일 추가, 계정 의존 조회). 초안 5건을 워커에게 맡겨 작성·검토, 마지막 초안은 도아 부서별 권한 틀(시험 3,886개 통과). ERP·지식코어·도아 역할(장부·교과서·직원)을 정리해 DB 구조 결정. (2) ERP: 퇴직연금 추계액 기준 확인, 운영 DB 건수 조회. (3) admin_fe: 여러 워커가 W17~W22 작업을…',tool:'Claude',score:9},
       {name:'이새봄',team:'HR사업본부',date:'12/23',title:'[사실] LG화학 조사 중 분리조치 자문에서, AI가 \'재택 전환 후 교육 수강은 가능하되 임금 불이익이 없…',body:'[사실] 확인된 AI 활용은 모두 슬랙 사내 AI 비서 \'진영이\'와의 대화이며, 발송 메일은 Gmail과 대조함(B경로 보강). [사실] 자문: LG화학 분리조치 검토와 회신 메일 작성·수정(B). [사실] 자문(기금): 무신사파트너스·에스앤제이랩 견적서와 회신 메일 작성(B). [사실] 사건: 동국생명과학 통화 녹음 요약, 팀장 보고문, 견적서·메일 작성(B). [사실] 사건(산재): 황동철님 경위서의 표 구성·1일 취급 중량 정리, 이경로님 서류 수정·도장 삽입, 정보공개 회신 19쪽 검토, 난청 전담TF 주소 조회(B). [사…',tool:'Claude',score:9},
       {name:'권은정',team:'노무관리팀',date:'12/23',title:'[사실] 16:32 발화: "혹시 서현개발 현장별로 고지내역 받을 수 있는 프로그램? 사이트? 이런거 만들어…',body:'[사실] 세션 3건(13:34~17:21), 직접 입력한 발화 20턴이다. [사실] 도구는 PowerShell 59회, Bash 10회, Write 5회, 법령 조문 조회 4회, Read 3회, 노션 검색 2회, Edit 2회, 스킬 2회, Grep 1회를 썼다(진행 표시용 도구 제외). [사실] 스킬은 퇴직정산 검수용과 써니사이드업 통합본용을 썼다. [사실] 검수 대상 파일을 경로로 첨부하고, 결과를 받은 뒤 짧은 발화로 수정을 이어서 지시했다. [사실] 진흥테크 검수에서 명세서의 야간수당 누락 표시와 피벗 미갱신이 발견되어 고쳤…',tool:'Claude',score:8.4},
+      {name:'길경찬',team:'기업지원팀',date:'12/23',title:'[사실] 이날의 핵심은 12-21에 미응답으로 남겨 둔 질문 하나가 닫히면서 산출물의 성격이 바뀐 것이다 —…',body:'[사실] 2026-12-23(수) 업무 대화는 1건이다. claude.ai(작업·채팅)는 0건이고, (Claude Code) 「Claude code context」(session_01Ds1iQVGNU66bEkzDJtDDyp) 신규 3행이 전부다. 성격은 12-21에 산출한 계속고용 교육자료 실무용 초안(13쪽)에 도원 내부 검토 기준을 반영해 20쪽 v2로 다시 만든 것이다. [불확실] 이 3행에는 타임스탬프가 없고 전사에 사용자 메시지 행이 렌더링되지 않아,…',tool:'Claude',score:7},
       {name:'곽대영',team:'기업지원팀',date:'12/23',title:'[사실] 자동 판정에 자체진행 기준이 빠진 것을 직접 지적해 원인을 찾게 하고, 판정 규칙 4가지(고령자 자…',body:'[사실] 직접 대화 세션 1건(직접 입력 2회), 예약 작업 3건 실행. 1) 직접 대화: 12/22 예약분 지원금 일괄 판정 결과에 자체진행 기준이 반영되지 않은 원인 확인 요청 → 전날 수정이 스킬·루틴에 저장되지 않았고, 자체신청으로 뺀 사업장이 보고에서 누락된 점 확인 2) 직접 대화: 수정안 4가지를 17시 루틴과 스킬에 반영 요청 → 루틴은 저장 완료, 스킬은 수정본 파일까지 작성 3) 예약: 12/22분 지원금 일괄 판정(12/23 오전까지 지연 실행, 할 일 19건) 4) 예약: 12/23분 지원금 일괄 판정(담당 2…',tool:'Claude',score:6},
       {name:'박희랑',team:'노무관리팀',date:'12/23',title:'[추측·흔적 기반] ②번 송도웰니스 건. [사실] 박희랑은 AI의 산출 근거(통상임금 계산 전제)를 그대로…',body:'① [사실] 양정분산부인과 - 사업장에서 메일로 온 급여 수정 요청을 박희랑이 AI(Slack 봇 \'권설옥 부장\', claude-opus-5-6)에게 확인·적용 지시(13:54)→AI가 목혜균·이경아·김선화 등 수당·연장시간 조정 및 고옥순 계좌 입력을 발송본·합산본·이체명세서·위하고·임금대장기재사항에 반영(14:05). [사실] AI가 전날 이미 처리해 두고도 멘션 누락으로 박희랑에게 알리지 못해 수정 전 금액 파일이 사업장에 그대로 남아있던 사실이 드러남(14:07~14:15)→박희랑이 지적, AI가 원인을 인정하고 향후 멘션…',tool:'Claude',score:6},
       {name:'함지우',team:'기업지원팀',date:'12/23',title:'직접 요청 없이도 아침 예약 3건이 그대로 돌아, 어제(12-22) 보낸 임채 환급 완료·수임료 안내 메일…',body:'GIJI 요청 3건(모두 예약 자동 실행, 직접 요청 0건). - 정기 점검(예약): 4대보험 접수완료 처리확인(전체 담당자, 09:34), 노무사 담당 적용제외 최초 연락 점검(10:06), 전날 보낸 메일 기록(10:08) → 12-22 발신 2건 진행상황 기록(서천군수산업협동조합·(의)세연의료재단 임채 환급 완료·수임료 안내) - 자동 안내 수신: 아침 브리핑(긴급 3 — 회신기한 2·보험료 추가납부 고지 확인 1, 리마인더 3 — 임채 자료요청 D+30), 메일 도착 3건(충정운수(주) 수임료 안내 회신·(주)다온컴퍼니 임채…',tool:'Claude',score:5}
@@ -1116,10 +1117,10 @@ let AI_MVP_DATA = {
   /* [v8 인사팀] 팀별 활용 분포 — 이번 달 누적 일지 건수 (내림차순)
      주: 급여파트는 노무관리팀에 합산 (TEAM_ALIAS) */
   weeklyGrid: [
-    {team:'기업지원팀', total:11, avgRate:45, weekEntries:16, daily:[
+    {team:'기업지원팀', total:11, avgRate:48, weekEntries:18, daily:[
       {dateStr:'2026-12-21', used:7, entries:7, rate:64, isFuture:false},
       {dateStr:'2026-12-22', used:5, entries:5, rate:45, isFuture:false},
-      {dateStr:'2026-12-23', used:3, entries:4, rate:27, isFuture:false},
+      {dateStr:'2026-12-23', used:4, entries:6, rate:36, isFuture:false},
       {dateStr:'2026-12-24', used:0, entries:0, rate:0, isFuture:true},
       {dateStr:'2026-12-25', used:0, entries:0, rate:0, isFuture:true}
     ]},
@@ -3018,7 +3019,7 @@ const newC=[{team:'자문팀',cat:'노동사건'},{team:'건설팀',cat:'건설�
 const newP=[{co:'(주)강동엔지니어링',amt:3300000},{co:'에스원월드',amt:1100000},
   {co:'머니무브(주)',amt:2200000},{co:'정형외과의원',amt:220000},
   {co:'마틸다네일샵',amt:2200000},{co:'거산테크',amt:550000}];
-let ci=0,pi=0,ctT=3,pmT=228,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
+let ci=0,pi=0,ctT=3,pmT=265,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
 function now(){return new Date().toTimeString().slice(0,5);}
 
 function pushContract(){const d=newC[ci%newC.length];ci++;d.time=now();const prev=ctT;ctT++;
