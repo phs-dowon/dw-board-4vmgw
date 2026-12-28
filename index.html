@@ -856,7 +856,7 @@ body{background:var(--bg);color:var(--text-primary);font-family:'Pretendard Vari
       <div class="col-inner" id="contractFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
     <div class="dual-col">
-      <div class="col-hdr"><div class="col-dot" style="background:var(--cyan)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">💰</span> 입금 완료 라이브</div><div class="col-cnt" id="pmTotal">275</div><div class="col-u">건</div></div><div class="col-monthly" data-card="payment"><span class="col-monthly-data">1월 370건 · 2월 377건 · 3월 459건 · 4월 559건 · 5월 423건 · 6월 447건 · 7월 438건 · 8월 424건 · 9월 420건 · 10월 422건 · 11월 507건 · 12월 275건</span><span class="col-monthly-tail">2026년</span></div>
+      <div class="col-hdr"><div class="col-dot" style="background:var(--cyan)"></div><div class="col-title"><span class="period-tag live">LIVE</span><span class="period-tag live" style="margin-left:4px;font-size:10px;opacity:.85">이번 달</span><span class="col-ico" aria-hidden="true">💰</span> 입금 완료 라이브</div><div class="col-cnt" id="pmTotal">276</div><div class="col-u">건</div></div><div class="col-monthly" data-card="payment"><span class="col-monthly-data">1월 370건 · 2월 377건 · 3월 459건 · 4월 559건 · 5월 423건 · 6월 447건 · 7월 438건 · 8월 424건 · 9월 420건 · 10월 422건 · 11월 507건 · 12월 276건</span><span class="col-monthly-tail">2026년</span></div>
       <div class="col-inner" id="paymentFeed" aria-live="polite" aria-atomic="false" aria-relevant="additions"></div>
     </div>
   </div>
@@ -1071,11 +1071,11 @@ function cItem(d,i,isNew){const e=document.createElement('div');e.className='fi'
 cHist.forEach((d,i)=>$('contractFeed').appendChild(cItem(d,i)));
 
 const pHist = [
+  {co:'김*해*',amt:1416920,time:'12/24'},
   {co:'(주)다*컴*니',amt:1298100,time:'12/24'},
   {co:'서*신*협*조*',amt:191700,time:'12/24'},
   {co:'울*중*새*을*고',amt:240200,time:'12/24'},
-  {co:'중*효*양*원',amt:660000,time:'12/24'},
-  {co:'(주)에*치*티*웃*싱*스*',amt:920800,time:'12/24'}
+  {co:'중*효*양*원',amt:660000,time:'12/24'}
 ];
 function pItem(d,i,isNew){const e=document.createElement('div');e.className='fi';
   e.innerHTML=`<div class="fi-status" style="background:var(--cyan)"></div><div class="fi-info"><div class="fi-team">${d.co}</div><div class="fi-meta">입금 완료 · ${d.time||'방금'}</div></div>${isNew?'<span class="fi-new">NEW</span>':''}<div class="fi-amt">${fmt(d.amt)}</div>`;
@@ -1106,6 +1106,7 @@ let AI_MVP_DATA = {
   /* [v8 인사팀] 베스트 사례 — 전일 작성 일지 중 점수 높은 순으로 회전 */
   bestCases: [
       {name:'김동우',team:'기업지원팀',date:'12/24',title:'[Claude Code] 안내 창이 막히는 문제를 오케스트레이터 세션에 맡기자, 원인을 공용 창 부품의 닫힘…',body:'[Claude Code] 안내 창이 막히는 문제를 오케스트레이터 세션에 맡기자, 원인을 공용 창 부품의 닫힘 처리 결함으로 좁히고 작은 시험 페이지에서 72번 중 72번 재현한 뒤 선택지(가/나)를 표로 비교해 제시. 추천안 확정 후 워커 배정까지 한 흐름으로 이어졌고, 연도 4자리 건은 저장 쪽 방어 로직까지 추가로 찾아냄.',tool:'Claude',score:9},
+      {name:'길경찬',team:'기업지원팀',date:'12/24',title:'[사실] 이날의 핵심은 AI가 만들어 낸 안내문 금액을 본인이 가설 한 줄로…',body:'[사실] AI가 노션 검토관리 표만 보고 만든 안내문 금액을 본인이 가설 한 줄(「노션은 추정치, 어드민 가입확인서 지표로 확정된 금액」)로 뒤집음. AI가 신청서 지표와 고시 원문으로 역산해 접수금액과 1% 이내로 맞는 것을 확인했고, 추정값 대신 실제 접수 기록으로 안내문을 완성함. 그대로 나갔으면 고객에게 약 618만원 적은 금액이 안내될 뻔한 건.',tool:'Claude',score:9},
       {name:'권은정',team:'노무관리팀',date:'12/24',title:'[의견] 본인이 먼저 계산하고 AI에는 검산을 맡겨 책임과 역할이 분명했고, 전환일·근무시간·주휴…',body:'[사실] 12/24 13:38 "11월 급여가 잘못 나가 12월 급여대장에 소급분으로 올리기로 했어. 내가 구해서 반영을 해놨거든? 맞는지 봐주라~" 요청. [의견] 본인이 먼저 계산하고 AI에는 검산을 맡겨 책임과 역할이 분명했고, 전환일·근무시간·주휴 조건을 미리 줘서 재질문 없이 검산이 끝남. [사실] 이 검산은 12월 급여로 다 상계되지 않고 남는 금액 확인, 상계 동의서 작성, 업체 안내 메일까지 이어짐.',tool:'Claude',score:8.9},
       {name:'조하늘',team:'기업지원팀',date:'12/24',title:'[사실] 애광원 5개 사업장을 한 번의 지시로 NAS·노션에 일괄 업로드하고, 어드민 스크래핑 데이터로 노션…',body:'[사실] 애광원 5개 사업장을 한 번의 지시로 NAS·노션에 일괄 업로드하고, 어드민 스크래핑 데이터로 노션 사업장 기초정보 5개 항목(기업규모·표준산업 대/세분류·산재보험업종코드·성장유망업종)을 비어있는 곳만 자동 보강. [의견] 사업장별 서류 분류·업로드·기초정보 입력이라는 반복 수작업을 에이전트 일괄 처리로 압축한 점이 효율적.',tool:'Claude',score:8},
       {name:'박희랑',team:'노무관리팀',date:'12/24',title:'[추측·흔적 기반] 바르다임병원 신규입사자 조OO 건에서, AI가 단순 서류 작성을 넘어 차량유지비를 포함한…',body:'[추측·흔적 기반] 바르다임병원 신규입사자 조OO 건에서, AI가 단순 서류 작성을 넘어 차량유지비를 포함한 기본급 구성으로는 2026년 최저임금에 미달한다는 점을 스스로 계산해 적발하고, 계약서 발송 전 확인·확정을 요청한 장면임[추측]. 실무자가 놓치기 쉬운 법적 리스크(최저임금 위반)를 AI가 선제적으로 차단하고 대안까지 함께 제시한 점이 돋보임[의견…',tool:'Claude',score:7},
@@ -1116,11 +1117,11 @@ let AI_MVP_DATA = {
   /* [v8 인사팀] 팀별 활용 분포 — 이번 달 누적 일지 건수 (내림차순)
      주: 급여파트는 노무관리팀에 합산 (TEAM_ALIAS) */
   weeklyGrid: [
-    {team:'기업지원팀', total:11, avgRate:36, weekEntries:25, daily:[
+    {team:'기업지원팀', total:11, avgRate:38, weekEntries:26, daily:[
       {dateStr:'2026-12-21', used:7, entries:7, rate:64, isFuture:false},
       {dateStr:'2026-12-22', used:5, entries:5, rate:45, isFuture:false},
       {dateStr:'2026-12-23', used:4, entries:6, rate:36, isFuture:false},
-      {dateStr:'2026-12-24', used:3, entries:4, rate:27, isFuture:false},
+      {dateStr:'2026-12-24', used:4, entries:5, rate:36, isFuture:false},
       {dateStr:'2026-12-25', used:1, entries:3, rate:9, isFuture:false}
     ]},
     {team:'노무관리팀', total:10, avgRate:20, weekEntries:19, daily:[
@@ -3018,7 +3019,7 @@ const newC=[{team:'자문팀',cat:'노동사건'},{team:'건설팀',cat:'건설�
 const newP=[{co:'(주)강동엔지니어링',amt:3300000},{co:'에스원월드',amt:1100000},
   {co:'머니무브(주)',amt:2200000},{co:'정형외과의원',amt:220000},
   {co:'마틸다네일샵',amt:2200000},{co:'거산테크',amt:550000}];
-let ci=0,pi=0,ctT=3,pmT=275,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
+let ci=0,pi=0,ctT=3,pmT=276,leadN=14,srcN=8,srcG=4,srcB=2,cnTotal=14,cnToday=5;
 function now(){return new Date().toTimeString().slice(0,5);}
 
 function pushContract(){const d=newC[ci%newC.length];ci++;d.time=now();const prev=ctT;ctT++;
